@@ -1,0 +1,82 @@
+/* Custom CSS */
+.navbar-brand {
+    font-weight: bold;
+}
+
+.hero-section {
+    background-color: #1e5128;
+    color: white;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.btn-primary {
+    background-color: #1e5128;
+    border-color: #1e5128;
+}
+
+.btn-primary:hover {
+    background-color: #153e1c;
+    /* Darker green */
+    border-color: #153e1c;
+}
+
+.footer {
+    background-color: #1e5128;
+    color: white;
+    padding: 3rem 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Category Buttons */
+.category-button {
+    background-color: #f8f9fa;
+    /* Light background */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    color: #333;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.category-button:hover {
+    background-color: #1e5128;
+    /* Dark Green on Hover */
+    color: white;
+}
+
+.category-button.active {
+    background-color: #1e5128;
+    /* Dark Green on Active */
+    color: white;
+}
+
+.category-buttons-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Two columns */
+    gap: 0.5rem;
+    /* Spacing between buttons */
+}
